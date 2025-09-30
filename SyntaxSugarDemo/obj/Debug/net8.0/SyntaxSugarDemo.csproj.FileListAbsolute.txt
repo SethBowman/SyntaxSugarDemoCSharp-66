@@ -1,0 +1,14 @@
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\bin\Debug\net8.0\SyntaxSugarDemo.exe
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\bin\Debug\net8.0\SyntaxSugarDemo.deps.json
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\bin\Debug\net8.0\SyntaxSugarDemo.runtimeconfig.json
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\bin\Debug\net8.0\SyntaxSugarDemo.dll
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\bin\Debug\net8.0\SyntaxSugarDemo.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\obj\Debug\net8.0\SyntaxSugarDemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\obj\Debug\net8.0\SyntaxSugarDemo.AssemblyInfoInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\obj\Debug\net8.0\SyntaxSugarDemo.AssemblyInfo.cs
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\obj\Debug\net8.0\SyntaxSugarDemo.csproj.CoreCompileInputs.cache
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\obj\Debug\net8.0\SyntaxSugarDemo.dll
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\obj\Debug\net8.0\refint\SyntaxSugarDemo.dll
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\obj\Debug\net8.0\SyntaxSugarDemo.pdb
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\obj\Debug\net8.0\SyntaxSugarDemo.genruntimeconfig.cache
+C:\Users\sethb\OneDrive\Desktop\repos\SyntaxSugarDemoCSharp-56\SyntaxSugarDemo\obj\Debug\net8.0\ref\SyntaxSugarDemo.dll
